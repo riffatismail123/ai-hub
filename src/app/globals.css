@@ -4,8 +4,13 @@
   --background: #ffffff;
   --foreground: #171717;
 }
+/* globals.css */
+.glass-bg {
+  background: radial-gradient(circle at bottom, var(--color1, rgba(139,92,246,0.1)) 0%, transparent 60%),
+              linear-gradient(to right, var(--color2, rgba(99,102,241,0.1)) 0%, transparent 100%);
+}
 
-@theme inline {
+.theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
